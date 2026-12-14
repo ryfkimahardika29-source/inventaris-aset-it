@@ -1,0 +1,3 @@
+# Database SQLite lokal (dibuat otomatis)
+database/*.sqlite
+.DS_Store
